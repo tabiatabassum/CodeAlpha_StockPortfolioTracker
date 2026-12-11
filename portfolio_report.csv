@@ -1,0 +1,4 @@
+Stock,Price (USD),Quantity,Value (USD),Allocation (%)
+AAPL,180.00,8,1440.00,65.75
+TSLA,250.00,3,750.00,34.25
+TOTAL,,11,2190.00,100.00
